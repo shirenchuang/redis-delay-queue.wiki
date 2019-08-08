@@ -1,4 +1,3 @@
-项目已经开源 ,源码地址: [RedisDelayQueue](https://github.com/shirenchuang/redis-delay-queue)
 
 ### 一、引入pom
 将项目中的 redis-delay-queue-core 模块打包 推送到自己公司的中央仓库,然后引入pom依赖
